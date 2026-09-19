@@ -1,4 +1,4 @@
-# Rigging a Limb 
+# Rigging a Limb  
 
 Start a project in the **Marionette Rig** format. It's exactly like
 Blockbench's Modded Entity format with a few
