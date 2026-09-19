@@ -8,4 +8,4 @@
 **Blockbench plugin**
 - [Rigging a Limb](Blockbench‐Plugin‐Rigging)
 - [Simulation](Blockbench‐Plugin‐Simulation)
-- [Exporting Java](Blockbench‐Plugin‐Export)
+- [Exporting Java](Blockbench Plugin Export)
