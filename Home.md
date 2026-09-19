@@ -74,6 +74,9 @@ nothing should change for your other projects.
 
 **Java library**
 
+Really not too useful unless you're writing a model from scratch or forking the library. If you're using the Blockbench plugin, 
+the only crucial thing to check out is the last section in [Creating an Entity](Java-Library-Creating-an-Entity).
+
 * [Concepts](Java-Library-Concepts) — parts, limbs, the solver, the coordinate conventions
 * [Creating an Entity](Java-Library-Creating-an-Entity) — entity, model and renderer, start to finish
 * [API Reference](Java-Library-API-Reference) — every class and its useful methods
