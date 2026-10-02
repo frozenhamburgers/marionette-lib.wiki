@@ -36,11 +36,11 @@ repositories {
 
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
-    implementation fg.deobf("curse.maven:marionette-lib-1361747:7085904")
+    implementation fg.deobf("curse.maven:marionette-lib-1361747:9033319")
 }
 ```
 
-Replace `7085904` with the version's Curse Maven file ID if you are using a
+Replace `9033319` with the version's Curse Maven file ID if you are using a
 different version.
 
 Also don't forget to declare it as a dependency in
